@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <input type="number" id="display" readonly> 
+        <div class="buttons-grid">
+            <!-- Linha 1 -->
+            <button class="operation" id="clear">C</button>
+            <button class="operation" id="backspace">←</button>
+            <button class="operation" id="percentage">%</button>
+            <button class="operation" id="divide">÷</button>
+
+            <!-- Linha 2 -->
+            <button class="number-value" id="seven">7</button>
+            <button class="number-value" id="eight">8</button>
+            <button class="number-value" id="nine">9</button>
+            <button class="operation" id="multiply">x</button>
+
+            <!-- Linha 3 -->
+            <button class="number-value" id="four">4</button>
+            <button class="number-value" id="five">5</button>
+            <button class="number-value" id="six">6</button>
+            <button class="operation" id="subtract">-</button>
+
+            <!-- Linha 4 -->
+            <button class="number-value" id="one">1</button>
+            <button class="number-value" id="two">2</button>
+            <button class="number-value" id="three">3</button>
+            <button class="operation" id="add">+</button>
+
+            <!-- Linha 5 -->
+             <button class="modes-calc" id="modes">
+                <svg width="100" height="150" viewBox="0 0 100 150" xmlns="http://w3.org">
+                    <defs>
+                        <mask id="calculator-mask">
+                            <rect width="100" height="150" rx="15" fill="white" />
+                            <rect x="15" y="15" width="70" height="25" rx="4" fill="black" />
+                            <circle cx="25" cy="65" r="8" fill="black" />
+                            <circle cx="50" cy="65" r="8" fill="black" />
+                            <circle cx="75" cy="65" r="8" fill="black" />
+                            <circle cx="25" cy="95" r="8" fill="black" />
+                            <circle cx="50" cy="95" r="8" fill="black" />
+                            <circle cx="75" cy="95" r="8" fill="black" />
+                            <circle cx="25" cy="125" r="8" fill="black" />
+                            <circle cx="50" cy="125" r="8" fill="black" />
+                            <circle cx="75" cy="125" r="8" fill="black" />
+                        </mask>
+                    </defs>
+                    <rect width="100" height="150" rx="15" fill="white" mask="url(#calculator-mask)" />
+                </svg>
+            </button>
+            <button class="zero number-value" id="zero">0</button>
+            <button class="decimal" id="decimal">,</button>
+            <button class="equals" id="equals">=</button>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="calculator-container">
+        <input type="number" id="display" readonly>
+
+        <div class="buttons-grid">
+
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button>0</button>
+            <button>+</button>
+            <button>-</button>
+            <button>x</button>
+            <button>÷</button>
+            <button>=</button>
+            <button>←</button>
+            <button>C</button>
+            <button>,</button>
+            <button>%</button>
+            <button>
+                <svg width="100" height="150" viewBox="0 0 100 150" xmlns="http://w3.org">
+                    <defs>
+                        <mask id="calculator-mask">
+                            <rect width="100" height="150" rx="15" fill="white" />
+                            <rect x="15" y="15" width="70" height="25" rx="4" fill="black" />
+                            <circle cx="25" cy="65" r="8" fill="black" />
+                            <circle cx="50" cy="65" r="8" fill="black" />
+                            <circle cx="75" cy="65" r="8" fill="black" />
+                            <circle cx="25" cy="95" r="8" fill="black" />
+                            <circle cx="50" cy="95" r="8" fill="black" />
+                            <circle cx="75" cy="95" r="8" fill="black" />
+                            <circle cx="25" cy="125" r="8" fill="black" />
+                            <circle cx="50" cy="125" r="8" fill="black" />
+                            <circle cx="75" cy="125" r="8" fill="black" />
+                        </mask>
+                    </defs>
+                    <rect width="100" height="150" rx="15" fill="white" mask="url(#calculator-mask)" />
+                </svg>
+            </button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html> -->
